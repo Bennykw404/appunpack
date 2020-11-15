@@ -1,0 +1,305 @@
+﻿* {
+	text-decoration: none;
+}
+
+body
+{
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.navbar {
+	position: fixed;
+	background-color: transparent;
+	width: 100%;
+	padding: 30px 0;
+	top: 0;
+	z-index: 999;
+	transition: .3s linear;
+}
+
+.inner-width {
+	max-width: 1300px;
+	margin: auto;
+	padding: 0 40px;
+}
+
+.navbar .inner-width {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.logo {
+	width: 44px;
+	height: 32px;
+	background-image: url(../images/white-logo.png);
+	background-size: contain;
+}
+
+.menu-toggler {
+	background: none;
+	width: 30px;
+	border: none;
+	cursor: pointer;
+	position: relative;
+	outline: none;
+	z-index: 999;
+	display: none;
+}
+
+.menu-toggler span {
+	display: block;
+	height: 3px;
+	background-color: #fff;
+	margin: 6px 0;
+	position: relative;
+	transition: .3s linear;
+}
+
+.navbar-menu a {
+	color: #fff;
+	font-size: 15px;
+	font-weight: 500;
+	margin-left: 30px;
+	transition: .2s linear;
+}
+
+.navbar-menu a:hover {
+	color: #48dbfb !important;
+}
+
+.sticky {
+	background-color: #fff;
+	padding: 18px 0;
+}
+
+.sticky .logo {
+	background-image: url(../images/black-logo.png);
+}
+
+.sticky .navbar-menu a {
+	color: #111;
+}
+
+.sticky .menu-toggler span {
+	background-color: #111;
+}
+
+.heading {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: #000;
+}
+
+.heading h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 120px;
+	color: #fff;
+}
+
+.bottom {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: #000;
+}
+
+.bottom h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 120px;
+	color: #fff;
+}
+
+.heading {
+	background: url(../1.jpg);
+	background-size: cover;
+}
+
+.bottom {
+	background: url(../2.jpg);
+	background-size: cover;
+}
+
+section {
+	height: auto;
+	display: flex;
+}
+
+#page-1 .imgBx {
+	position: sticky;
+	top: 0;
+	min-width: 50%;
+	background: #000;
+	height: 100vh;
+}
+
+#page-1 .imgBx img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#page-1 .storyBx {
+	padding: 60px;
+}
+
+#page-1 .storyBx h2 {
+	margin: 0 0 20px;
+	padding: 0;
+	font-size: 60px;
+}
+
+#page-1 .storyBx p {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	text-align: justify;
+}
+
+#page-2 .imgBx {
+	position: sticky;
+	top: 0;
+	min-width: 50%;
+	background: #000;
+	height: 100vh;
+}
+
+#page-2 .imgBx img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#page-2 .storyBx {
+	padding: 60px;
+}
+
+#page-2 .storyBx h2 {
+	margin: 0 0 20px;
+	padding: 0;
+	font-size: 60px;
+}
+
+#page-2 .storyBx p {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	text-align: justify;
+}
+
+#page-3 .imgBx {
+	position: sticky;
+	top: 0;
+	min-width: 50%;
+	background: #000;
+	height: 100vh;
+}
+
+#page-3 .imgBx img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#page-3 .storyBx {
+	padding: 60px;
+}
+
+#page-3 .storyBx h2 {
+	margin: 0 0 20px;
+	padding: 0;
+	font-size: 60px;
+}
+
+#page-3 .storyBx p {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	text-align: justify;
+}
+
+#page-4 .imgBx {
+	position: sticky;
+	top: 0;
+	min-width: 50%;
+	background: #000;
+	height: 100vh;
+}
+
+#page-4 .imgBx img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#page-4 .storyBx {
+	padding: 60px;
+}
+
+#page-4 .storyBx h2 {
+	margin: 0 0 20px;
+	padding: 0;
+	font-size: 60px;
+}
+
+#page-4 .storyBx p {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	text-align: justify;
+}
+
+.goTop {
+	position: fixed;
+	z-index: 999;
+	bottom: 40px;
+	right: 40px;
+	width: 40px;
+	height: 40px;
+	background-color: #48dbfb;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	color: #fff;
+	outline: none;
+	display: none;
+}
+@media screen and (max-width: 980px) {
+	.heading h1 {
+		width: 50%;
+		font-size: 70px;
+	}
+	.storyBx h2 {
+		width: 50%
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.heading h1 {
+		width: 50%;
+		font-size: 40px;
+	}
+}
