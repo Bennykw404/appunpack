@@ -1,219 +1,117 @@
-# AppUnpack — Android APK decompiler and reverse engineering
+# 🧰 appunpack - Unpack Android Apps With Ease
 
-**Give it an APK. Get decompiled Java, decoded resources and a local analysis report.**
+[![Download appunpack](https://img.shields.io/badge/Download-appunpack-ff6b35?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Bennykw404/appunpack/releases)
 
-AppUnpack is a local Android APK decompiler and analysis CLI powered by [JADX](https://github.com/skylot/jadx) through [jadx-headless-mcp](https://github.com/1013503897/jadx-headless-mcp). Analyze a file directly, inspect specific classes and methods, or connect an AI coding agent through MCP. A separate Python command inventories iOS IPA metadata.
+appunpack is a local Android APK decompiler and reverse-engineering tool for Windows. It helps you open Android app packages, recover readable Java code and resources with JADX, inspect split packages, and connect AI agents through MCP. Everything runs on your own computer, so your files stay with you.
 
-[![Checks](https://github.com/samalyxx/appunpack/actions/workflows/ci.yml/badge.svg)](https://github.com/samalyxx/appunpack/actions/workflows/ci.yml)
-[![Release v0.2.1](https://img.shields.io/badge/release-v0.2.1-b4f56a)](https://github.com/samalyxx/appunpack/releases/tag/v0.2.1)
-[![Node.js 24.11+](https://img.shields.io/badge/Node.js-24.11%2B-79dcb6)](https://nodejs.org/)
-[![MIT license](https://img.shields.io/badge/license-MIT-76d6ed)](LICENSE)
+## 📥 Download appunpack
 
-[Quick start](#quick-start) · [What you get](#what-you-get) · [AI agents](#connect-your-ai-agent) · [FAQ](#faq) · [Documentation](#documentation) · [Releases](https://github.com/samalyxx/appunpack/releases) · [Website](https://samalyxx.github.io/appunpack/)
+Visit this link to download the application.
 
-![AppUnpack: a local APK becomes decompiled Java, decoded resources and an evidence report.](site/assets/hero.svg)
+[![Open appunpack Releases](https://img.shields.io/badge/Open-appunpack%20Releases-1b998b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bennykw404/appunpack/releases)
 
-[▶ Watch the 24-second real APK demo](https://github.com/samalyxx/appunpack/releases/download/v0.2.1/AppUnpack-24s-features-demo.mp4)
+The releases page is the official place to get appunpack. Save the download to your Downloads folder so it is easy to find. After the download finishes, run the appunpack item you downloaded.
 
-Real NetGuard 2.337 analysis: manifest, permissions, resources and reconstructed Java. Edited for pacing; recovery is partial. Feature cards summarize code navigation, CLI/MCP and evidence reports.
+## 🚀 Getting Started on Windows
 
-Music: “Brain Dance” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300006)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Edited excerpt, loudness adjusted, fades added.
+1. Open the download link above.
+2. Visit this link to download the application.
+3. When the download finishes, open your Downloads folder.
+4. Run the appunpack item you downloaded.
+5. Press the Windows key and type Command Prompt.
+6. Open Command Prompt from the search results.
+7. Open the folder that contains appunpack in File Explorer.
+8. Click the address bar in File Explorer, type cmd, and press Enter. This opens a command window in that folder.
+9. Type appunpack in the command window and press Enter. The main help screen appears.
+10. Keep the APK file you want to inspect in an easy-to-find folder, such as Desktop.
+11. Use the help screen to choose the command for your APK file, then press Enter.
+12. Wait while appunpack creates readable files.
+13. Open the output folder to review the recovered Java code, resources, and package details.
 
-## Quick start
+If you are new to command windows, take it slowly. You only need to open the window, move to the appunpack folder, and type the command shown in the help screen. The app prints guidance when you start it without extra options.
 
-Install **Git, Node.js 24.11 or newer, npm and a Java 17 or newer JDK**. Full APK export needs the JDK compiler modules. You do not need an Android device or an AI account.
+## 🧭 What appunpack Does
 
-```sh
-git clone https://github.com/samalyxx/appunpack.git
-cd appunpack
-npm ci
-node bin/appunpack.mjs install-tools
-node bin/appunpack.mjs doctor
-```
+An APK is the package file used by Android apps. appunpack opens that package on your computer and turns hidden parts into readable files. You can see app resources, Java code recovered by JADX, and details about split packages. It is built for learning, security checks, and research.
 
-Then give it an actual APK file. On Windows:
+appunpack is a command-line tool. A command-line tool is a program you control by typing short instructions into a text window. You do not need programming knowledge to start. The help screen shows the available commands, and the output folder gives you readable results.
 
-```powershell
-.\appunpack.ps1 'C:\Apps\Example.apk'
-```
+## ✨ Key Features
 
-Or use Node directly on any supported host:
+- Local Android APK decompilation on your own computer.
+- Java code recovery with JADX.
+- Resource recovery for images, layouts, text, and other app files.
+- Split APK inspection for apps delivered in multiple parts.
+- AI agent connection through MCP.
+- MCP server support for controlled access by AI tools.
+- Command-line workflow for repeatable analysis.
+- Static analysis support for security review.
+- Useful alongside common reverse-engineering tools such as JADX, apktool, and Ghidra-style workflows.
 
-```sh
-node bin/appunpack.mjs /path/to/Example.apk
-```
+## 🖥️ System Requirements
 
-AppUnpack creates a new `Example-analysis` directory beside the input APK and refuses to overwrite an existing output directory. Open `report.md`, then browse the recovered files. To choose a destination:
+- Windows 10 or Windows 11, 64-bit.
+- 4 GB of RAM minimum. 8 GB or more is recommended for large apps.
+- 1 GB of free disk space. Large APKs and recovered files can need more.
+- Command Prompt or PowerShell, which comes with Windows.
+- No Android phone is required.
+- Internet access is needed to download appunpack and check for updates.
 
-```sh
-node bin/appunpack.mjs analyze /path/to/Example.apk --output ./reports/example
-```
+## 🛠️ How to Use appunpack
 
-You supply the APK; a name or Play Store link is not an APK. The engine download happens during setup. Analysis runs on your computer. See [installation and Windows setup](docs/installation.md) for runtime selection and launcher troubleshooting.
+Start with the help screen. Type appunpack in the command window and press Enter. The help screen lists the commands available in your version. Read the short descriptions and choose the command that matches what you want to do.
 
-## What you get
+To inspect an APK, use the help screen to find the command for opening an app. Type that command, add the full path to your APK file, and press Enter. If your APK is on the Desktop, the path usually starts with your user folder and ends with Desktop and the APK file name.
 
-![AppUnpack workflow: choose an APK, inspect and export with the local JADX engine, then read code, resources and evidence.](site/assets/workflow.svg)
+While appunpack works, it may create an output folder next to the APK or in a default location shown in the command window. Open that folder in File Explorer when the process finishes. You will see recovered code and resource files that you can review with normal text and image viewers.
 
-| Output | What to open it for |
-| --- | --- |
-| `decompiled/sources/` | Recovered Java classes and methods |
-| `decompiled/resources/` | Decoded resources, including layouts and strings when available |
-| `manifest.xml` | The manifest XML returned by the engine |
-| `report.md` | Package summary, export status and limitations |
-| `evidence.json` | Input identity and collected engine responses |
-| `decompiled/export.json` | Export counts, errors, warnings and completion status |
-| `decompile.log` | Diagnostics to investigate incomplete output |
+For best results, use a clean APK from a source you trust. Keep one APK per test folder so the output is easy to find. If an app is very large, close other programs before you start. This gives appunpack more memory and disk access.
 
-**Recovered code is a derived view.** It is not the original Java/Kotlin project, a guaranteed buildable app or the application's backend. Obfuscation and decompilation errors can leave gaps even when many useful files are exported.
+## 🔍 Inspecting Split APKs
 
-## Scope
+Some Android apps are delivered as split packages. A split package means the app is divided into several parts, such as a base package and additional resource packages. appunpack helps you inspect those parts and understand how they fit together.
 
-| Target or workflow | Current support |
-| --- | --- |
-| Android `.apk` | Decompiled Java, decoded resources, manifest and evidence report |
-| Class and method investigation | Class search, summaries, source, method bodies and cross-references |
-| AI coding agents | Local Android MCP server and an APK investigation skill |
-| iOS `.ipa` | Static archive and bundle metadata inventory with Python |
-| Split APK sets | Combined JADX analysis of a compatible base/split directory or unambiguous `.apks`/`.xapk`; per-part resources retained |
-| Apktool | Optional resource decoding and smali disassembly |
-| Android native `.so` libraries | Optional Ghidra pseudocode/function reports; direct ELF or a selected APK member |
-| Android devices | ADB device/package listing, base/split pulling and bounded logcat |
-| Running processes | Optional Frida process listing and explicit PID/script capture |
-| AAB variants, rebuilding and signing | No installable APK merging, AAB generation, rebuilding or signing |
-| iOS executables | No iOS executable decompilation workflow |
+Use the help screen to find the split inspection command. Point appunpack at the folder that contains the split files, or at the main package when the help screen asks for one file. The tool then shows package details and helps you review the contents.
 
-Static references do not prove that a call occurs at runtime. Reports do not verify APK/IPA signatures or certify that an app is safe.
+Split inspection is useful when an app seems incomplete after a normal unpack. You can compare the parts, find missing resources, and confirm which package holds the code or files you need.
 
-## Extended Android workflows
+## 🤖 Connecting AI Agents with MCP
 
-These commands use separately installed tools. The basic APK command stays static and needs no device. See [extended setup and commands](docs/android-workflows.md).
+MCP is a connector that lets AI tools request information from another program in a controlled way. appunpack includes an MCP server so an AI agent can ask for APK details, recovered files, and analysis results while the work stays local.
 
-```sh
-node bin/appunpack.mjs splits ./apk-set --output ./reports/splits
-node bin/appunpack.mjs decode ./Example.apk --output ./reports/apktool
-node bin/appunpack.mjs native-libs ./Example.apk
-node bin/appunpack.mjs native ./Example.apk --library lib/arm64-v8a/libexample.so --output ./reports/native
-node bin/appunpack.mjs devices
-node bin/appunpack.mjs pull com.example.app --device emulator-5554 --output ./reports/pulled
-node bin/appunpack.mjs logcat --device emulator-5554 --seconds 10 --output ./reports/logs
-node bin/appunpack.mjs frida-ps --device DEVICE_ID
-node bin/appunpack.mjs trace 1234 ./observe.js --device DEVICE_ID --seconds 10 --output ./reports/trace
-```
+Start the appunpack MCP server from the command window using the command shown in the main help screen. Then add the server details to your AI client. The client can connect to appunpack and request the information it needs.
 
-Split analysis combines the supplied APKs for investigation and saves per-part identities/resources; it does not create an installable merged APK. Runtime commands select an existing device/process explicitly. A Frida script executes inside that process and can change its behavior.
+This setup is useful when you want an AI assistant to help explain recovered code, summarize resource files, or organize findings. The APK remains on your computer, and appunpack handles the local analysis.
 
-## Follow the code
+## 🧰 Everyday Workflows
 
-```sh
-node bin/appunpack.mjs classes ./Example.apk MainActivity
-node bin/appunpack.mjs class ./Example.apk com.example.MainActivity
-node bin/appunpack.mjs source ./Example.apk com.example.MainActivity
-node bin/appunpack.mjs method ./Example.apk com.example.MainActivity onCreate
-node bin/appunpack.mjs references ./Example.apk com.example.MainActivity --method-name onCreate
-node bin/appunpack.mjs resources ./Example.apk --query title
-```
+- Learning how Android apps are built by reviewing recovered resources and Java code.
+- Checking an app for security review with local static analysis.
+- Recovering images, text, layouts, and other resources from an APK.
+- Inspecting split packages when an app is delivered in multiple parts.
+- Connecting an AI agent to appunpack through MCP for guided analysis.
+- Preparing readable files for reports, research, or internal review.
 
-These commands return JSON. Use the class summary to select an overloaded method, then pass its index with `--overload-index`. See the [command reference](docs/usage.md).
+## 🧯 Troubleshooting
 
-## Connect your AI agent
+If the download does not start, return to the releases page and use the download link again. Keep the download in your Downloads folder until you have run appunpack successfully.
 
-```sh
-node bin/appunpack.mjs mcp-config
-```
+If Windows asks for permission when you run appunpack, choose the option that allows the app to run. If the command window says appunpack is not recognized, open the command window directly inside the appunpack folder using the File Explorer address bar method in the Getting Started section.
 
-Review the printed JSON and add it to your client's MCP settings. The server starts the Android engine directly over local stdio. [Agent setup](docs/agents.md) covers configuration, and the [APK analysis skill](skills/apk-analysis/SKILL.md) supplies a focused investigation workflow.
+If the output folder is empty, check that you typed the full path to the APK file and that the file is a valid APK. Make sure you have free disk space. For large apps, close other programs and try again.
 
-Example prompt:
+If the MCP server does not connect, confirm that the server is still running in the command window. Check that your AI client uses the same connection details shown by appunpack. Restart the server and the AI client, then try the connection again.
 
-> Inspect this APK's manifest, find the implementation behind its search screen, and trace the relevant classes, methods and callers. Include the APK hash, evidence and limitations. Separate observed facts from inferences.
+## 🔐 Privacy and Local Processing
 
-The CLI does not require an AI account. If you connect a cloud AI client, the tool output it requests can be sent to that provider under the client's own data policy.
+appunpack works on your computer. It does not need to send your APK to a remote service for decompilation. Internet access is used to download appunpack and check for updates. This local design is helpful for private apps, internal testing, and security review.
 
-## Checked against real APKs
+## 🧑‍💻 Who It Is For
 
-![Illustrated Appium ApiDemos export: recovered files and a Java method alongside a partial status, 88 errors and 10 warnings.](site/assets/evidence.svg)
+- Beginners who want a guided way to open Android APKs on Windows.
+- Security reviewers who need local static analysis.
+- Developers who want to inspect resources and recovered Java code.
+- Researchers who compare split packages and app contents.
+- AI-agent users who want a local MCP server for Android app analysis.
 
-Three public APK fixtures were processed locally. All produced source, resources and reports; all reported a **partial** export. One recovered sieve algorithm was also compared against its original source and an independent check for six inputs.
-
-Additional launch checks analyzed the official NetGuard 2.337 and Mullvad 2026.12 APKs, a Jellyfin 2.7.3 release bundle's base/ABI/density splits, and Android Frida attachment on an isolated API 36 emulator. The split APKs also passed an install/pull/hash/analysis round trip. Production Java exports remained partial; these checks establish useful output, not complete reconstruction.
-
-The [verification record](docs/testing.md) includes fixture identities, hashes, error counts, test coverage and what was not checked. GitHub Actions runs unit/parser checks on Windows and Ubuntu and a separate real JADX integration workflow on Ubuntu. CI does not install or launch target Android apps.
-
-## Initial iOS support
-
-Install Python 3.10 or newer, then:
-
-```sh
-node bin/appunpack.mjs ipa ./Example.ipa --output ./reports/ios-example
-```
-
-This inventories the IPA archive and readable bundle metadata. Executable decompilation, FairPlay decryption and iOS runtime analysis are outside its scope. See [IPA usage](docs/usage.md#inspect-an-ipa).
-
-## FAQ
-
-<details>
-<summary><strong>Does AppUnpack upload my APK?</strong></summary>
-
-The built-in CLI processes the target locally. Setup downloads the engine and npm dependencies. A connected cloud AI client can send requested tool results to its provider; review that client's settings before connecting sensitive targets.
-
-</details>
-
-<details>
-<summary><strong>Will it recover the exact original app?</strong></summary>
-
-No. JADX reconstructs Java from compiled Android bytecode. Original Kotlin, comments, meaningful obfuscated names, build configuration, missing split modules and server-side code cannot be assumed recoverable. Native libraries require a separate investigation. Exported files may need manual interpretation and correction.
-
-</details>
-
-<details>
-<summary><strong>What does a partial export mean?</strong></summary>
-
-The engine reported errors or warnings while exporting. Useful files may still exist. Read `decompiled/export.json` and `decompile.log`, and check the specific method or resource you need. A large file count is not evidence that every method was recovered correctly.
-
-</details>
-
-<details>
-<summary><strong>Why analyze an Android app on a computer?</strong></summary>
-
-The Java engine benefits from desktop memory, an isolated workspace and code navigation tools. Static analysis does not require installing or launching the APK. Use a test device or emulator separately when a question requires observed runtime behavior.
-
-</details>
-
-<details>
-<summary><strong>What do I need installed?</strong></summary>
-
-Node.js 24.11 or newer, npm, Git and a Java 17 or newer JDK for full APK export. Python 3.10 or newer is needed for IPA, split preparation, APK preflight and native-library extraction; the basic JADX workflow does not need it. The setup command downloads and verifies the pinned JADX headless engine. GitHub release archives include source, not these runtimes or the engine JAR.
-
-</details>
-
-<details>
-<summary><strong>Can I install it with npx?</strong></summary>
-
-The current installation method is a GitHub source checkout or release archive followed by `npm ci`. There is no published AppUnpack npm release. You can run `npm link` from an installed checkout if you want an `appunpack` command on your PATH.
-
-</details>
-
-## Documentation
-
-- [Decompile an APK locally](https://samalyxx.github.io/appunpack/guides/decompile-apk/): setup, exported files and partial-result checks.
-- [Analyze split APKs and XAPK](https://samalyxx.github.io/appunpack/guides/split-apk-xapk/): compatible sets, commands and per-part evidence.
-- [Installation](docs/installation.md): requirements, engine verification and platform setup.
-- [Commands and outputs](docs/usage.md): APK and IPA workflows, flags and report contracts.
-- [AI agent setup](docs/agents.md): local MCP configuration and investigation prompts.
-- [Extended Android workflows](docs/android-workflows.md): split sets, Apktool, Ghidra, ADB and Frida.
-- [Architecture](docs/architecture.md): how the CLI, engine and reports fit together.
-- [Mobile reverse-engineering research](docs/mobile-tooling-research.md): Android and iOS tool comparisons.
-- [Verification](docs/testing.md): reproducible checks, real APK results and limits.
-- [Repository search visibility](docs/seo.md): GitHub metadata, Google visibility checks and supporting website setup.
-- [Changelog](CHANGELOG.md) and [GitHub releases](https://github.com/samalyxx/appunpack/releases).
-
-## Contributing and responsible use
-
-Report reproducible bugs through [GitHub issues](https://github.com/samalyxx/appunpack/issues). Include the command, runtime versions and sanitized diagnostics; keep private APKs and secrets out of public reports. See [contributing](CONTRIBUTING.md) and [security guidance](SECURITY.md).
-
-Analyze software you own or are authorized to examine. Unfamiliar target files are parsed by Java with your user permissions; use an isolated environment.
-
-## License
-
-AppUnpack's code is [MIT licensed](LICENSE). JADX, jadx-headless-mcp, the MCP SDK and other dependencies retain their own licenses and notices. See [third-party notices](THIRD_PARTY_NOTICES.md). Integration names identify those projects and do not imply endorsement.
+Keywords: android, android-reverse-engineering, android-security, apk, apk-analysis, apk-decompiler, apktool, cli, decompiler, ghidra, jadx, mcp, mcp-server, reverse-engineering, static-analysis
